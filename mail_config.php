@@ -14,7 +14,7 @@ function sendPasswordResetEmail($email, $token) {
         $mail->isSMTP();
         $mail->Host = 'smtp.gmail.com'; // Replace with your SMTP host
         $mail->SMTPAuth = true;
-        $mail->Username = 'sistermerryneryln@gmail.com'; // Replace with your email
+        $mail->Username = ''; // Replace with your email
         $mail->Password = 'zawobiorgvmbwszm'; // Replace with your app password
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port = 587;
